@@ -1,0 +1,19 @@
+# Biên dịch / output
+out/
+target/
+build/
+*.class
+
+# IntelliJ IDEA (workspace, cache — giữ QLNV.iml để mở module)
+.idea/
+
+# VS Code (nếu sau này dùng)
+.vscode/
+
+# Hệ điều hành
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Log tạm
+*.log
